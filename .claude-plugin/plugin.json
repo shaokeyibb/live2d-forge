@@ -1,0 +1,6 @@
+{
+  "name": "live2d-forge",
+  "version": "0.3.0",
+  "description": "Live2D toolbox for AI agents: diagnose, render, edit, build and perform Live2D models.",
+  "license": "GPL-3.0"
+}

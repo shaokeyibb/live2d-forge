@@ -1,0 +1,10 @@
+[submodule "vendor/umamo"]
+	path = vendor/umamo
+	url = https://github.com/umamoorg/umamo.git
+[submodule "vendor/CubismWebFramework"]
+	path = vendor/CubismWebFramework
+	url = https://github.com/Live2D/CubismWebFramework.git
+[submodule "refs/cubism-web-samples"]
+	path = refs/cubism-web-samples
+	url = https://github.com/Live2D/CubismWebSamples.git
+	update = none

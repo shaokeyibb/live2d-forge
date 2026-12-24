@@ -1,0 +1,15 @@
+# Generated projects and local models: never commit model files you may not redistribute
+/workspace/
+/refs/*
+!/refs/cubism-web-samples
+# Built viewer page (the Cubism Core it loads is downloaded from Live2D into the user cache)
+/src/live2d_forge/_viewer*/
+/dist/
+/viewer/node_modules/
+/forge-core/build/
+/forge-core/.gradle/
+.gradle/
+__pycache__/
+.venv/
+*.pyc
+.env
